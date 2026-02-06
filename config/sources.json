@@ -1,0 +1,20 @@
+{
+  "rtb": {
+    "downloads": [
+      {
+        "name": "rtb_rent_index",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/RIH02/CSV/1.0/en"
+      }
+    ]
+  },
+  "ppr": {
+    "download_url": "https://www.propertypriceregister.ie/"
+  },
+  "cso": {
+    "matrix_ids": ["NDQ04"],
+    "language": "en",
+    "format": "CSV",
+    "version": "1.0",
+    "base_url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset"
+  }
+}
