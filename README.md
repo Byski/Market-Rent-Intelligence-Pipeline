@@ -36,8 +36,8 @@ uvicorn src.api.main:app --reload
 
 ## Example usage
 
-- Visit `<dashboard-url>` for the dashboard
-- Call `/prices?area=Dublin`
+- Open the dashboard in your browser after starting Streamlit
+- Call the `/prices` endpoint after starting the API (for example: `/prices?area=Dublin`)
 
 ## Dependencies
 
