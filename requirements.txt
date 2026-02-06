@@ -1,0 +1,8 @@
+pandas
+pyarrow
+duckdb
+requests
+fastapi
+uvicorn
+streamlit
+truststore
